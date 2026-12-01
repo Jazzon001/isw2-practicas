@@ -9,6 +9,6 @@ Práctica 3:
 Práctica 4:
 Práctica 5:
 Práctica 6:
-Práctica 7:
+Práctica 7: LEARN-CAP-5BC13866 - ADR-001 (practica-7/adr-001-arquitectura.md)
 Práctica 8:
 Práctica 9:
