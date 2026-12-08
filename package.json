@@ -1,0 +1,8 @@
+{
+  "name": "isw2-practicas",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
